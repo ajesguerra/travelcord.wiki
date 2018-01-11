@@ -1,1 +1,0 @@
-The wiki for this project is located under the webdev repo:[TravelCord Wiki](https://github.com/ajesguerra/webdev-esguerra-arnold/wiki/Project/_edit)``
